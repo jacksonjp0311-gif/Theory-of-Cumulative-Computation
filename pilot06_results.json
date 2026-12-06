@@ -1,0 +1,51 @@
+{
+  "sessions": 64,
+  "regimes": 256,
+  "distinct_demo_pairs": 81,
+  "totals": {
+    "fresh": {
+      "queries": 1536,
+      "correct": 1352,
+      "abstain": 184,
+      "candidate_checks": 14008,
+      "verification": 5073,
+      "reads": 0,
+      "writes": 0,
+      "heldout_queries": 768,
+      "heldout_correct": 637
+    },
+    "history": {
+      "queries": 1536,
+      "correct": 1352,
+      "abstain": 184,
+      "candidate_checks": 3031,
+      "verification": 5073,
+      "reads": 1536,
+      "writes": 1536,
+      "heldout_queries": 768,
+      "heldout_correct": 637
+    },
+    "adaptive_cache": {
+      "queries": 1536,
+      "correct": 1352,
+      "abstain": 184,
+      "candidate_checks": 3031,
+      "verification": 5073,
+      "reads": 1536,
+      "writes": 1536,
+      "heldout_queries": 768,
+      "heldout_correct": 637
+    },
+    "wrong_history": {
+      "queries": 1536,
+      "correct": 0,
+      "abstain": 1536,
+      "candidate_checks": 3031,
+      "verification": 1546,
+      "reads": 1536,
+      "writes": 1536,
+      "heldout_queries": 768,
+      "heldout_correct": 0
+    }
+  }
+}
