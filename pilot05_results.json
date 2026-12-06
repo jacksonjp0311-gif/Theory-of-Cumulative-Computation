@@ -1,0 +1,44 @@
+{
+  "sessions": 64,
+  "regimes": 256,
+  "queries": 1099,
+  "matched_compiled_cache": 1099,
+  "totals": {
+    "fresh": {
+      "n": 1099,
+      "correct": 1099,
+      "abstain": 0,
+      "discovery": 6594,
+      "verify": 1099,
+      "read": 0,
+      "write": 0
+    },
+    "compiled": {
+      "n": 1099,
+      "correct": 1099,
+      "abstain": 0,
+      "discovery": 1536,
+      "verify": 1099,
+      "read": 843,
+      "write": 256
+    },
+    "strong_cache": {
+      "n": 1099,
+      "correct": 1099,
+      "abstain": 0,
+      "discovery": 1536,
+      "verify": 1099,
+      "read": 843,
+      "write": 256
+    },
+    "wrong_history": {
+      "n": 1099,
+      "correct": 0,
+      "abstain": 1099,
+      "discovery": 0,
+      "verify": 1099,
+      "read": 1099,
+      "write": 0
+    }
+  }
+}
