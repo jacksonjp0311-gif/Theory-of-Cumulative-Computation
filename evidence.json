@@ -1,0 +1,21 @@
+{
+  "schema": "cumulative-computation.observational.v1",
+  "date": "2026-12-06",
+  "sessions": 243,
+  "entries": 14798,
+  "initial_bytes": 8557928,
+  "invalid_lines": 0,
+  "first_utc": "2026-10-18T12:15:04Z",
+  "last_utc": "2026-12-06T15:38:03Z",
+  "outcomes": {
+    "pass": 5542,
+    "abstain": 9070,
+    "fail": 135,
+    "error": 51
+  },
+  "math_entries": 334,
+  "math_unique_keys": 333,
+  "math_repeat_occurrences": 1,
+  "token_cost": null,
+  "chain_integrity_verified": false
+}
