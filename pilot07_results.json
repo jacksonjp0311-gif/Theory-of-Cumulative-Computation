@@ -1,0 +1,78 @@
+{
+  "training_runs": 12,
+  "training_steps": 36,
+  "train_seconds": 0.9321551998727955,
+  "rows": [
+    {
+      "family": "sum",
+      "case": 0,
+      "expected": "ledger_append:math:sum-verified",
+      "actual": "ledger_append:math:sum-verified",
+      "correct": true,
+      "status": "pass",
+      "order": 3,
+      "seconds": 0.024832900031469762
+    },
+    {
+      "family": "sum",
+      "case": 1,
+      "expected": "ledger_append:math:sum-verified",
+      "actual": "ledger_append:math:sum-verified",
+      "correct": true,
+      "status": "pass",
+      "order": 3,
+      "seconds": 0.020470499992370605
+    },
+    {
+      "family": "product",
+      "case": 0,
+      "expected": "ledger_append:math:product-verified",
+      "actual": "ledger_append:math:product-verified",
+      "correct": true,
+      "status": "pass",
+      "order": 3,
+      "seconds": 0.023860400018747896
+    },
+    {
+      "family": "product",
+      "case": 1,
+      "expected": "ledger_append:math:product-verified",
+      "actual": "ledger_append:math:product-verified",
+      "correct": true,
+      "status": "pass",
+      "order": 3,
+      "seconds": 0.030437399982474744
+    },
+    {
+      "family": "gcd",
+      "case": 0,
+      "expected": "ledger_append:math:gcd-verified",
+      "actual": "ledger_append:math:gcd-verified",
+      "correct": true,
+      "status": "pass",
+      "order": 3,
+      "seconds": 0.03655279998201877
+    },
+    {
+      "family": "gcd",
+      "case": 1,
+      "expected": "ledger_append:math:gcd-verified",
+      "actual": "ledger_append:math:gcd-verified",
+      "correct": true,
+      "status": "pass",
+      "order": 3,
+      "seconds": 0.029550099978223443
+    }
+  ],
+  "unseen": {
+    "status": "pass",
+    "order": 1,
+    "predictions": [
+      "ledger_append:math:normalize",
+      "ledger_append:math:gcd-context",
+      "ledger_append:math:gcd-verified"
+    ]
+  },
+  "fixed_second_order_correct": 6,
+  "first_order_majority_correct": 2
+}
